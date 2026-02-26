@@ -1,5 +1,13 @@
 # AGI-BUS — Impresa di Soli Agenti
 
+> ⛔ **PROPRIETÀ INTELLETTUALE RISERVATA — ALL RIGHTS RESERVED**
+>
+> Questo progetto è protetto da copyright e **NON è open source**.
+> Qualsiasi utilizzo richiede una **Licenza Commerciale a pagamento**.
+> Leggere [EULA.md](EULA.md) prima di procedere. Contatto: dev@smartstaysrl.com
+>
+> © 2025–2026 Nicola — SmartStay SRL
+
 ## Visione
 
 AGI-BUS è un'impresa interamente gestita da agenti AI, organizzati in reparti
