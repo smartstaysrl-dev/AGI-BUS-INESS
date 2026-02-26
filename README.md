@@ -4,9 +4,10 @@
 >
 > Questo progetto è protetto da copyright e **NON è open source**.
 > Qualsiasi utilizzo richiede una **Licenza Commerciale a pagamento**.
-> Leggere [EULA.md](EULA.md) prima di procedere. Contatto: dev@smartstaysrl.com
+> Leggere [EULA.md](EULA.md) prima di procedere.
+> Contatto: CONTATTO TRAMITE GITHUB
 >
-> © 2025–2026 Nicola — SmartStay SRL
+> © 2025–2026 Nicola - Andrea — SmartStay SRL
 
 ## Visione
 
